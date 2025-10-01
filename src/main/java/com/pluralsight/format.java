@@ -2,10 +2,14 @@ package com.pluralsight;
 
 public class format {
     public static void main(String[] args) {
-
+        System.out.println(formatName("delon", "bobb"));
     }
-public static void  formatName(){
-        System.out.println();
-}
 
-}
+        // Method that formats the name
+        public static String formatName(String first, String last) {
+            return last + ", " + first;
+        }
+
+        }
+
+
